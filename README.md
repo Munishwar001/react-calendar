@@ -1,16 +1,77 @@
-# React + Vite
+# Calendar
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a React + Vite calendar app with a modular wall-calendar UI. It includes month navigation, range selection, and per-month notes stored in the browser.
 
-Currently, two official plugins are available:
+## Project Structure
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```text
+src/
+	App.jsx
+	App.css
+	index.css
+	main.jsx
+	components/
+		Calendar/
+			calendar.css
+			CalendarGrid.jsx
+			DayCell.jsx
+			FlipPage.jsx
+			NotesPanel.jsx
+			WallCalendar.jsx
+			wallcalender.jsx
+		UI/
+			Button.jsx
+	constants/
+		calendarConstants.js
+	hooks/
+		useCalendar.js
+		useRangeSelection.js
+	utils/
+		calendarUtils.js
+```
 
-## React Compiler
+### Folder Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- `components/Calendar` contains the calendar UI split into reusable parts.
+- `components/UI` contains shared UI primitives like the button wrapper.
+- `hooks` holds the calendar state and range-selection logic.
+- `utils` contains date helpers used by the grid and selection logic.
+- `constants` stores shared calendar data such as month images and labels.
 
-## Expanding the ESLint configuration
+## How To Run
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install dependencies first:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build the project for production:
+
+```bash
+npm run build
+```
+
+Preview the production build locally:
+
+```bash
+npm run preview
+```
+
+Run lint checks:
+
+```bash
+npm run lint
+```
+
+## Notes
+
+- The app uses local storage for monthly notes.
+- The calendar navigation and range selection are handled in reusable hooks.
+- The main entry component is `src/components/Calendar/WallCalendar.jsx`.
