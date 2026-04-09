@@ -2,8 +2,12 @@
 
 This is a React + Vite calendar app with a modular wall-calendar UI. It includes month navigation, range selection, and per-month notes stored in the browser.
 
-## Project Structure
+## Live Demo & Code
+ Live Demo: https://munishwar001.github.io/react-calendar/
+## Preview
+ vedio Demo : https://drive.google.com/file/d/1EJ8z64hVDbmUV1iN_PpczQ0zwrYTBBCR/view?usp=sharing
 
+## Project Structure
 ```text
 src/
 	App.jsx
